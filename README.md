@@ -10,24 +10,24 @@ Built as a community resource by [Vets in Gurgaon](https://www.vetsingurgaon.com
 
 | Resource | Format | How it helps |
 | --- | --- | --- |
-| [Pet Health Record](downloads/pdf/pet-health-record.pdf) | PDF | Printable pet profile, allergies, vet contacts, care history |
-| [Vet Visit Preparation](downloads/pdf/vet-visit-preparation.pdf) | PDF | Symptoms, medicine list, questions and follow-up notes |
-| [Pet Boarding Checklist](downloads/pdf/pet-boarding-checklist.pdf) | PDF | Facility questions, packing and care handover |
-| [Pet Emergency Contact Card](downloads/pdf/pet-emergency-contact-card.pdf) | PDF | Printable owner, backup and veterinary clinic contacts |
-| [Vaccination & Care Tracker](downloads/csv/vaccination-and-care-tracker.csv) | CSV | Dates and veterinarian-confirmed next-due dates |
-| [Symptoms & Appointment Log](downloads/csv/symptoms-and-appointment-log.csv) | CSV | Track observations and veterinary follow-up |
-| [Pet Care Expenses](downloads/csv/pet-care-expense-tracker.csv) | CSV | Track vet, boarding, grooming and related costs |
+| [Pet Health Record](pet-health-record.pdf) | PDF | Printable pet profile, allergies, vet contacts, care history |
+| [Vet Visit Preparation](vet-visit-preparation.pdf) | PDF | Symptoms, medicine list, questions and follow-up notes |
+| [Pet Boarding Checklist](pet-boarding-checklist.pdf) | PDF | Facility questions, packing and care handover |
+| [Pet Emergency Contact Card](pet-emergency-contact-card.pdf) | PDF | Printable owner, backup and veterinary clinic contacts |
+| [Vaccination & Care Tracker](vaccination-and-care-tracker.csv) | CSV | Dates and veterinarian-confirmed next-due dates |
+| [Symptoms & Appointment Log](symptoms-and-appointment-log.csv) | CSV | Track observations and veterinary follow-up |
+| [Pet Care Expenses](pet-care-expense-tracker.csv) | CSV | Track vet, boarding, grooming and related costs |
 
 ### Interactive tool
 
-- [Printable pet profile card generator](tools/pet-profile-card.html). Fill it in locally and use your browser's **Print → Save as PDF** option.
+- [Printable pet profile card generator](pet-profile-card.html). Fill it in locally and use your browser's **Print → Save as PDF** option.
 - [Download hub](index.html) — a static HTML page suitable for **GitHub Pages**.
 
 ### How to use
 
 1. Choose a printable PDF, download, and print on A4 paper.
 2. Open a CSV in Excel, Google Sheets or another spreadsheet app; save a private copy and fill it with your own information.
-3. For a quick profile card, open `tools/pet-profile-card.html`, enter details and print or save as PDF.
+3. For a quick profile card, open `pet-profile-card.html`, enter details and print or save as PDF.
 4. Keep completed records private. **Do not upload filled medical records or phone numbers into public GitHub Issues.**
 5. For care schedules and medication information, record only what your qualified veterinarian has advised.
 
